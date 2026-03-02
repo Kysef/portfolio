@@ -9,7 +9,7 @@ import Preloader from "./components/Preload";
 
 import Layout from "./views/Layout";
 import AboutDetails from "./views/AboutDetails";
-import ProjectsDetails from "./views/projectsDetails";
+import ProjectsDetails from "./views/ProjectsDetails";
 
 function App() {
   const location = useLocation();
