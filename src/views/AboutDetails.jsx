@@ -2,8 +2,8 @@ import React, { useState } from "react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { motion } from "framer-motion";
 
-import aboutPageIcon from "../assets/11.jpg";
-import aboutPageBanner from "../assets/5.jpg";
+import aboutPageIcon from "../assets/61.jpg";
+import aboutPageBanner from "../assets/108.jpg";
 
 import hw from "../assets/hw.webp";
 import bb from "../assets/bb.webp";

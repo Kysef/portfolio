@@ -1,6 +1,5 @@
 import About from "../components/About";
 import Skills from "../components/Skills";
-import Projects from "../components/Projects";
 import Contact from "../components/Contact";
 import CursorPreview from "../components/CursorPreview";
 
@@ -14,9 +13,7 @@ function Layout({ accentColor,setAccentColor }) {
       </section>
 
         <CursorPreview/>
-      {/* <section className="w-full">
-        <Projects accentColor={accentColor} />
-      </section> */}
+      
       
       <section className="w-full">
         <Contact accentColor={accentColor} setAccentColor={setAccentColor}/>   
